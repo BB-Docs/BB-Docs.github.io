@@ -2,6 +2,7 @@
 title: "According to What Is Explained Concerning 'Love Thy Friend as Thyself,'"
 subtitle: "'According to What Is Explained Concerning 'Love Thy Friend as Thyself,'' Rabash, Article No. 7, 1984 (Shlavei HaSulam; Kabbalah for the Beginner, p. 146). Recorded…"
 date: 2026-11-29
+audio: true
 ---
 
 ### Opening
