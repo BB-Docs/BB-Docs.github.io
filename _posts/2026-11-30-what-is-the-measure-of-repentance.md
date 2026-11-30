@@ -2,6 +2,7 @@
 title: "What Is the Measure of Repentance?"
 subtitle: "'What Is the Measure of Repentance?' Rabash, Article No. 1, 1989 (Shlavei HaSulam, vol. 4, p. 22). Recorded lesson by Rav Laitman, December 2002, the day after the…"
 date: 2026-11-30
+audio: true
 ---
 
 ### Opening
