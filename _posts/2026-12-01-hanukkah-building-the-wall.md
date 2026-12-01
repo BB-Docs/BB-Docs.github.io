@@ -2,6 +2,7 @@
 title: "Hanukkah Building the Wall"
 subtitle: "Rabash, Letter No. 6 (a Hanukkah letter). Recorded lesson by Rav Laitman, Hanukkah season (exact date not given), with Q&A."
 date: 2026-12-01
+audio: true
 ---
 
 ### Opening
