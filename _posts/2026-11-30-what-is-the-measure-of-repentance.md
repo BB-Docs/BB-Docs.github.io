@@ -17,7 +17,7 @@ Rabash writes that repentance "unto the Lord your God" means equivalence of form
 
 #### The AHP of ascent and six thousand years
 
-- "The aqab itself cannot be corrected by a person." First GE is built in the soul, then the AHP is incorporated in it. Coarseness of the root and level one are already in GE, a permanent state; what remains is levels two, three and four, raised from Beria, Yetzira and Assiya into Atzilut.
+- "The AHP itself cannot be corrected by a person." First GE is built in the soul, then the AHP is incorporated in it. Coarseness of the root and level one are already in GE, a permanent state; what remains is levels two, three and four, raised from Beria, Yetzira and Assiya into Atzilut.
 - Each AHP as a whole is called two thousand years, so all three are six thousand states. The vessels of the posterior that can't be incorporated are the stony heart.
 - At the end of the six thousand, an action from above gathers all six thousand actions into one, and by it the stony heart is corrected too. This is the seventh millennium, Shabbat, his end of correction. Then come the eighth, ninth and tenth millennia.
 
