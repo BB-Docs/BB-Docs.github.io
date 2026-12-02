@@ -187,10 +187,11 @@ url_for() { local b="${1%.md}"; printf "%s/lessons/%s/%s/%s/%s/" \
 # and survives closing the window / a flaky deploy. Updates aren't re-announced.
 announce_new() {
   local i base title all="" n=0 sorted bases=()
+  # Use "if", not "&&", in the loop below: with set -e and pipefail, an "&&"
+  # that is false on the LAST item (an update) fails this assignment and kills
+  # the script right after the push (no Telegram post, no audio). Keep comments
+  # OUT of the $(...) itself: macOS bash 3.2 misparses quotes in them.
   sorted="$(for ((i = 0; i < M; i++)); do
-              # `if`, not `&&`: under `set -e -o pipefail` an `&&` that's false on
-              # the LAST item (an update) fails this assignment and kills the
-              # script right after the push — no Telegram post, no audio.
               if [ "${CHG_TAG[$i]}" = "N" ]; then echo "${CHG_FINAL[$i]}"; fi
             done | sort)"
   if [ -z "$sorted" ]; then
