@@ -2,6 +2,7 @@
 title: "Letter4 Authority of One"
 subtitle: "Rabash, Letter No. 4, February 10, 1955. Recorded lesson by Rav Laitman, May 2003, with Q&A."
 date: 2026-12-02
+audio: true
 ---
 
 ### Opening
