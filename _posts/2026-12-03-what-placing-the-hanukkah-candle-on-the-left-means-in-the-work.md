@@ -2,6 +2,7 @@
 title: "What Placing the Hanukkah Candle on the Left Means in the Work,"
 subtitle: "'What Placing the Hanukkah Candle on the Left Means in the Work,' Rabash, Article No. 11, 1990 (Shlavei HaSulam vol. 4, Holidays, p. 63). Recorded lesson by Rav Laitman…"
 date: 2026-12-03
+audio: true
 ---
 
 ### Opening
