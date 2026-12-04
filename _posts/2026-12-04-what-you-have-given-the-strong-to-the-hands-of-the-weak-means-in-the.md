@@ -2,6 +2,7 @@
 title: "What 'You Have Given the Strong to the Hands of the Weak' Means in the Work,"
 subtitle: "'What 'You Have Given the Strong to the Hands of the Weak' Means in the Work,' Rabash, Article No. 13, 1991 (Shlavei HaSulam vol. 4, p. 76). Recorded lesson by Rav…"
 date: 2026-12-04
+audio: true
 ---
 
 ### Opening
