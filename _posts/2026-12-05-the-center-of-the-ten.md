@@ -2,6 +2,7 @@
 title: "The Center of the Ten,"
 subtitle: "'The Center of the Ten,' selected passages from the sources, excerpts 31–32: Rabash, 'A Prayer for the Exile of the Shechina,' and Rabash, 'What Is 'The Children of Esau…"
 date: 2026-12-05
+audio: true
 ---
 
 ### Opening
