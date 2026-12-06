@@ -2,6 +2,7 @@
 title: "Mighty Rock of My Salvation"
 subtitle: "'Mighty Rock of My Salvation' (Maoz Tzur), Rabash, Article No. 13, 1985 (The Writings of Rabash, vol. 1, p. 101). Recorded lesson by Rav Laitman, December 19, 2003, with…"
 date: 2026-12-06
+audio: true
 ---
 
 ### Opening
