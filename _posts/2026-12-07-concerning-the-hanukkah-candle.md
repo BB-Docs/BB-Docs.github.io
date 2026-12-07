@@ -2,6 +2,7 @@
 title: "Concerning the Hanukkah Candle,"
 subtitle: "'Concerning the Hanukkah Candle,' Rabash, Article No. 9, 1986. Recorded lesson by Rav Laitman, December 21, 2003, with Q&A."
 date: 2026-12-07
+audio: true
 ---
 
 ### Opening
