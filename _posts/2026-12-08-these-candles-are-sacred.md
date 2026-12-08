@@ -2,6 +2,7 @@
 title: "These Candles Are Sacred,"
 subtitle: "'These Candles Are Sacred,' Rabash, Article No. 12, 1991 (Shlavei HaSulam vol. 4, Holidays, Hanukkah, p. 70). Recorded lesson by Rav Laitman, December 1, 2002, with Q&A."
 date: 2026-12-08
+audio: true
 ---
 
 ### Opening
