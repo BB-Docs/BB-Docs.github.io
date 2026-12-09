@@ -2,6 +2,7 @@
 title: "The Miracle of Hanukkah,"
 subtitle: "'The Miracle of Hanukkah,' Rabash, Article No. 7, 1987 (Shlavei HaSulam, Holidays, p. 54). Recorded lesson by Rav Laitman, November 28, 2002, with Q&A."
 date: 2026-12-09
+audio: true
 ---
 
 ### Opening
