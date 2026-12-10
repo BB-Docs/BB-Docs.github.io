@@ -2,6 +2,7 @@
 title: "What Are the Forces Required in the Work?"
 subtitle: "'What Are the Forces Required in the Work?' Rabash, Article No. 11, 1989 (Shlavei HaSulam, Holidays, Hanukkah, p. 47). Recorded lesson by Rav Laitman, December 2003…"
 date: 2026-12-10
+audio: true
 ---
 
 ### Opening
