@@ -2,6 +2,7 @@
 title: "Greeks Have Gathered Around Me,"
 subtitle: "'Greeks Have Gathered Around Me,' Rabash, Note No. 77. Recorded lesson by Rav Laitman, December 5, 2002, on Rabash's notes, with Q&A."
 date: 2026-12-11
+audio: true
 ---
 
 ### Opening
