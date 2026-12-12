@@ -2,6 +2,7 @@
 title: "Asking the Creator to Fill the Place between Us,"
 subtitle: "'Asking the Creator to Fill the Place between Us,' selected excerpts from the sources (Rabash, Article No. 5, 1991; Baal HaSulam, Letters No. 52 and 34), lesson 7 of the…"
 date: 2026-12-12
+audio: true
 ---
 
 ### Opening
