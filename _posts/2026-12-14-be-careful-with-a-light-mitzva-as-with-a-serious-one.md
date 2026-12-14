@@ -2,6 +2,7 @@
 title: "Be Careful with a Light Mitzva as with a Serious One"
 subtitle: "Rabash, Letter No. 9 (August 5, 1955, London), 'Be Careful with a Light Mitzva as with a Serious One' (The Writings of Rabash, Letters, Vol. 1, p. 33). Recorded lesson…"
 date: 2026-12-14
+audio: true
 ---
 
 ### Opening
