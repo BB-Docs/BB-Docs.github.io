@@ -2,6 +2,7 @@
 title: "For the Sake of My Brothers and Friends I Will Say, 'Let Peace Be in You'"
 subtitle: "Rabash, Letter No. 18 (May 11, 1956, Manchester), 'For the Sake of My Brothers and Friends I Will Say, 'Let Peace Be in You'' (The Writings of Rabash, Letters, Vol. 1…"
 date: 2026-12-15
+audio: true
 ---
 
 ### Opening
