@@ -55,7 +55,7 @@ Could the matter of intention make a person want more externality in the group's
 
 With beginners who have no scrutiny yet, do not talk about intention. Wait until it is clarified, and give them general treatment until the surrounding light works on them. They do not understand what drawing surrounding light means, but bit by bit insights come: out of the confusion they notice two things, three, ten, twenty, and they begin to feel inspired by these words or those. Gradually a person comes to know himself and to grade his impressions as good or bad, high or low, and even these values change: what he once called bad he may later call good. This is all a gradual development.
 
-Only with a person who already has the opportunity to cling to the right intention can one begin to speak of rising above beastly calculations. Some are capable of it and some are not. The recording ends as Rav Laitman begins to answer when a person can start this work.
+Only with a person who already has the opportunity to cling to the right intention can one begin to speak of rising above beastly calculations. Some are capable of it and some are not.
 
 ## Key Themes & Takeaways
 
