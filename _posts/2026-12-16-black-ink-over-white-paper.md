@@ -2,6 +2,7 @@
 title: "Black Ink over White Paper"
 subtitle: "Rabash, Letter No. 20 (June 15, 1956, Manchester), 'Black Ink over White Paper' (The Writings of Rabash, Letters, Vol. 1, p. 79). Recorded lesson by Rav Laitman, June…"
 date: 2026-12-16
+audio: true
 ---
 
 ### Opening
