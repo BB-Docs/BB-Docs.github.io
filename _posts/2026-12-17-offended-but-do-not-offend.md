@@ -2,6 +2,7 @@
 title: "Offended but Do Not Offend"
 subtitle: "Rabash, Letter No. 32 (April 12, 1957), 'Offended but Do Not Offend' (The Writings of Rabash, Letters, Vol. 1, p. 145). Recorded lesson by Rav Laitman, July 2, 2003…"
 date: 2026-12-17
+audio: true
 ---
 
 ### Opening
