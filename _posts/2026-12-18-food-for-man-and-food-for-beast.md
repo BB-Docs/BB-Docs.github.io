@@ -2,6 +2,7 @@
 title: "Food for Man and Food for Beast"
 subtitle: "Rabash, Letter No. 6 (April 15, 1955, London), 'Food for Man and Food for Beast' (The Writings of Rabash, Letters, Vol. 1, p. 17). Recorded lesson by Rav Laitman, June…"
 date: 2026-12-18
+audio: true
 ---
 
 ### Opening
