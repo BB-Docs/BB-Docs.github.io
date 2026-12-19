@@ -2,6 +2,7 @@
 title: "There Is None Else Besides Him,"
 subtitle: "Shamati, Article No. 1, 'There Is None Else Besides Him,' Baal HaSulam (heard February 6, 1944). Recorded lesson by Rav Laitman, October 2014, with Q&A. First lesson of…"
 date: 2026-12-19
+audio: true
 ---
 
 ### Opening
