@@ -2,6 +2,7 @@
 title: "Weeping and Mourning over a Worthy Person"
 subtitle: "Rabash, Letter No. 35 (Yom Kippur 1957), 'Weeping and Mourning over a Worthy Person' (The Writings of Rabash, Letters, Vol. 1, p. 157). Recorded lesson by Rav Laitman…"
 date: 2026-12-20
+audio: true
 ---
 
 ### Opening
