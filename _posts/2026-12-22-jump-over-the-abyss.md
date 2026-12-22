@@ -2,6 +2,7 @@
 title: "Jump Over the Abyss"
 subtitle: "Rabash, Letter No. 27 (December 18, 1956, Manchester) (The Writings of Rabash, Letters, Vol. 1, p. 106). Recorded lesson by Rav Laitman, July 1, 2003, with Q&A."
 date: 2026-12-22
+audio: true
 ---
 
 ### Opening
