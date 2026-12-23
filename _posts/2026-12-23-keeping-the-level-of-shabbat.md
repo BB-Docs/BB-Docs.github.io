@@ -2,6 +2,7 @@
 title: "Keeping the Level of Shabbat"
 subtitle: "Rabash, Letter No. 37 (October 25, 1957) (The Writings of Rabash, Letters, Vol. 1, p. 167). Recorded lesson by Rav Laitman, July 27, 2003, with Q&A."
 date: 2026-12-23
+audio: true
 ---
 
 ### Opening
