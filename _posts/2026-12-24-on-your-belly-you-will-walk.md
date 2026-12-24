@@ -2,6 +2,7 @@
 title: "On Your Belly You Will Walk"
 subtitle: "Rabash, Letter No. 45 (January 22, 1959, Tel Aviv) (The Writings of Rabash, Letters, Vol. 1, p. 199). Recorded lesson by Rav Laitman, July 31, 2003, with Q&A."
 date: 2026-12-24
+audio: true
 ---
 
 ### Opening
