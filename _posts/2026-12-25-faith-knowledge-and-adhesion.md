@@ -2,6 +2,7 @@
 title: "Faith Knowledge and Adhesion"
 subtitle: "Rabash, Letter No. 61 (June 11, 1962, Antwerp) (The Writings of Rabash, Letters, Vol. 1, p. 249). Recorded lesson by Rav Laitman, August 7, 2003, with Q&A."
 date: 2026-12-25
+audio: true
 ---
 
 ### Opening
