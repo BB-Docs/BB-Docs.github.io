@@ -2,6 +2,7 @@
 title: "The Ten as a Spiritual Vessel,"
 subtitle: "'The Ten as a Spiritual Vessel,' with excerpts from Rabash, Article No. 1, Part 1 (1984), 'The Purpose of Society – 1.' Recorded lesson by Rav Laitman, July 24, 2015…"
 date: 2026-12-26
+audio: true
 ---
 
 ### Opening
