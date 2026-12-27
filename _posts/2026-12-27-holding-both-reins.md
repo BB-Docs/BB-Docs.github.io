@@ -2,6 +2,7 @@
 title: "Holding Both Reins"
 subtitle: "Rabash, Letter No. 17 (January 18, 1956) (The Writings of Rabash, Letters, Vol. 1, p. 64). Recorded lesson by Rav Laitman, August 6, 2006, with Q&A."
 date: 2026-12-27
+audio: true
 ---
 
 ### Opening
