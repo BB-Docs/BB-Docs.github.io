@@ -1,6 +1,6 @@
 ---
 title: "The Hands of Faith"
-subtitle: "Rabash, a letter written from Manchester (The Writings of Rabash, Letters). Recorded lesson by Rav Laitman, June 1, 2003, with Q&A."
+subtitle: "Rabash, Letter No. 28 (January 2, 1957, Manchester) (The Writings of Rabash, Letters, Vol. 1, p. 111). Recorded lesson by Rav Laitman, June 1, 2003, with Q&A."
 date: 2026-12-21
 audio: true
 ---
