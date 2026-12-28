@@ -2,6 +2,7 @@
 title: "Entering the Single Authority"
 subtitle: "Rabash, Letter No. 42 (The Writings of Rabash, Letters, Vol. 1, p. 189). Recorded lesson by Rav Laitman, with Q&A."
 date: 2026-12-28
+audio: true
 ---
 
 ### Opening
