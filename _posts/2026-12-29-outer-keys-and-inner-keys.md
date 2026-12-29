@@ -2,6 +2,7 @@
 title: "Outer Keys and Inner Keys"
 subtitle: "Rabash, Letter No. 56 (June 6, 1962, Antwerp) (The Writings of Rabash, Letters, Vol. 1, p. 230). Recorded lesson by Rav Laitman, July 20, 2003, with Q&A."
 date: 2026-12-29
+audio: true
 ---
 
 ### Opening
