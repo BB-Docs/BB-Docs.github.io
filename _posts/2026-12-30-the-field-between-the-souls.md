@@ -2,6 +2,7 @@
 title: "The Field Between the Souls"
 subtitle: "Rabash, Letter No. 22 (July 7, 1956, Manchester) (The Writings of Rabash, Letters, Vol. 1, p. 91). Recorded lesson by Rav Laitman, July 2003, with Q&A."
 date: 2026-12-30
+audio: true
 ---
 
 ### Opening
