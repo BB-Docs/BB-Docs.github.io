@@ -2,6 +2,7 @@
 title: "Love Above the Abyss"
 subtitle: "Rabash, Letter No. 5 (February 24, 1955) (The Writings of Rabash, Letters, Vol. 1, p. 16). Recorded lesson by Rav Laitman, July 3, 2003, with Q&A."
 date: 2026-12-31
+audio: true
 ---
 
 ### Opening
