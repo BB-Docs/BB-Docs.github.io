@@ -2,6 +2,7 @@
 title: "What Does the Rule, 'Love Thy Friend as Thyself,' Give Us?"
 subtitle: "Rabash, Article No. 5, 1984, 'What Does the Rule, 'Love Thy Friend as Thyself,' Give Us?' Recorded lesson by Rav Laitman, May 7, 2003, with Q&A."
 date: 2027-01-01
+audio: true
 ---
 
 ### Opening
